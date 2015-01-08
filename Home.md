@@ -1,4 +1,4 @@
-Welcome to the handlebars-react wiki!
+Welcome to the handlebars-html-parser wiki!
 
 ## api idea
 https://github.com/isaacs/sax-js#usage
