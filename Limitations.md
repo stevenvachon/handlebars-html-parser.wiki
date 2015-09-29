@@ -1,3 +1,23 @@
+# Treating HTML as Text
+With regular Handlebars, you're producing a string that will probably be parsed by a browser at some point. This allows you to work with the template in any broken manner you choose, as long as the result is something can be parsed as HTML/XML:
+```handlebars
+<tag
+  {{#if something}}
+    attr="value">text</tag>
+  {{else}}
+    />
+  {{/if}}
+```
+This library is different because we are producing HTML fragments. You'll have to rewrite the above as:
+```handlebars
+{{#if something}}
+  <tag attr="value">text</tag>
+{{else}}
+  <tag/>
+{{/if}}
+```
+This is a more maintainable way of writing templates anyway.
+
 # Mismatched "Dynamic Tags"
 ```handlebars
 <{{tag}}> text </tag>
