@@ -1,5 +1,5 @@
 # Treating HTML as Text
-With regular Handlebars, you're producing a string that will probably be parsed by a browser at some point. This allows you to work with the template in any broken manner you choose, as long as the result is something can be parsed as HTML/XML:
+With regular Handlebars, you're producing a string that will probably be parsed by a browser at some point. This allows you to work with the template in any broken manner you choose, as long as the result is something that can be parsed as HTML/XML:
 ```handlebars
 <tag
   {{#if something}}
