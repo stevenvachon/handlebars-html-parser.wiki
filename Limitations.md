@@ -2,7 +2,7 @@
 ```handlebars
 <{{tag}}> text </tag>
 ```
-The HTML parser cannot know what the runtime value of `{{tag}}` will be, so it will see them as different tags and you'll end up with an incorrectly structured document.
+The HTML parser cannot know what the runtime value of `{{tag}}` will be, so it will see `</tag>` as either a parent's closer or a stray tag (which will be ignored). Ultimately, you'll end up with an incorrectly structured document.
 
 
 # IE® Conditional Comments
