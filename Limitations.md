@@ -2,7 +2,7 @@
 Downlevel-hidden comments are supported with or without nested conditions:
 ```html
 <!--[if lt IE 8]>
-  <![if gt IE 6]>
+  <![if gt IE 7]>
     <link href="stylesheets/ie.css" media="screen" rel="stylesheet" type="text/css"/>
   <![endif]>
 <![endif]-->
