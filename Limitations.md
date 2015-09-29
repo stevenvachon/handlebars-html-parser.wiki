@@ -21,7 +21,7 @@ This is a more maintainable way of writing templates anyway.
 # Mismatched "Dynamic Tags"
 ```handlebars
 <{{tagA}}> text </tag>
-{{! or }}
+{{!-- or --}}
 <{{tagA}}> text </{{tagB}}>
 ```
 The HTML parser cannot know what the runtime value of `{{tagA}}` will be, so it will see `</tag>` and `{{tagB}}` as either a parent's closer or as stray tags to be ignored. Ultimately, you'll end up with an incorrectly structured document.
