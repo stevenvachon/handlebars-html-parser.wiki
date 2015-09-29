@@ -8,7 +8,7 @@ With regular Handlebars, you're producing a string that will probably be parsed 
     />
   {{/if}}
 ```
-This library is different because we are producing HTML fragments. You'll have to rewrite the above as:
+This library is different because we are producing HTML fragments. You'll need to rewrite the above as:
 ```handlebars
 {{#if something}}
   <tag attr="value">text</tag>
