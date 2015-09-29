@@ -10,7 +10,7 @@ Downlevel-hidden comments are supported with or without nested conditions:
 Downlevel-revealed comments are ignored and their contents will be parsed as HTML:
 ```html
 <![if lt IE 9]>
-  <p>Please upgrade to Internet Explorer version 8.</p>
+  <p>Please upgrade to Internet Explorer version 9.</p>
 <![endif]>
 ```
 You can and *should* recreate this functionality with custom helpers.
