@@ -54,7 +54,7 @@ Sometimes this will work and sometimes it will not, depending on where your Hand
   {{/if}}
 </table>
 ```
-The `<a>` will be foster parented (moved outside of `<table>`), just as the browser would do because the HTML parser can see that it is inside a table.
+The `<a>` will be foster parented (moved outside of `<table>`, just as the browser would do) because the HTML parser can see that it is inside a table.
 ```handlebars
 <table>
   {{#if something}}
