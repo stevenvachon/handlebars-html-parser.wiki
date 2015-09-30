@@ -63,4 +63,4 @@ The `<a>` will be foster parented (moved outside of `<table>`, just as the brows
   {{/if}}
 </table>
 ```
-The `<a>` will not be foster parented here because the Handlebars expression is a runtime operation that is not and cannot be performed during compilation.
+The `<a>` will not be foster parented here because the Handlebars expression is a runtime operation that is not and cannot be performed during parsing (and subsequent compilation in your project or third-party library). The alternative would have been to dynamically split the expression into multiple parts, which not only increases complexity of the parser/compiler, but would impede runtime performance.
