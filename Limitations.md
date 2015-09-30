@@ -43,3 +43,24 @@ Downlevel-revealed comments are ignored and their contents will be parsed as HTM
 <![endif]>
 ```
 You can and *should* recreate this functionality with custom helpers.
+
+# Spec-Compliant HTML Parsing
+Sometimes this will work and sometimes it will not, depending on where your Handlebars expressions are.
+```handlebars
+<table>
+  <a>Should not be here.</a>
+  {{#if something}}
+    <tr><td>text</td></tr>
+  {{/if}}
+</table>
+```
+The `<a>` will be foster parented (moved outside of `<table>`), just as the browser would do because the HTML parser can see that it is inside a table.
+```handlebars
+<table>
+  {{#if something}}
+    <a>Should not be here.</a>
+    <tr><td>text</td></tr>
+  {{/if}}
+</table>
+```
+The `<a>` will not be foster parented here because the Handlebars expression is a runtime operation that is not and cannot be performed during compilation.
