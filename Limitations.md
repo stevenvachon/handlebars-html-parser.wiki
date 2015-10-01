@@ -36,7 +36,7 @@ Downlevel-hidden comments are supported with or without nested conditions:
   <![endif]>
 <![endif]-->
 ```
-Downlevel-revealed comments are ignored and their contents will be parsed as HTML:
+Downlevel-revealed comments are parsed as regular comments, which when compiled **will turn them into Downlevel-hidden comments**. Their contents will be parsed as HTML:
 ```html
 <![if gte IE 9]>
   <p>Your browser doesn't suck.</p>
