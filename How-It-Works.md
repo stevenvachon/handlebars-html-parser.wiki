@@ -12,7 +12,7 @@ is parsed via `Handlebars.parse()` into a syntax tree, then re-stringified into:
 ```
 where each "alias" is a reference to a statement in the current (first) level of the syntax tree.
 
-That new string, which now HTML-spec compliant, is then passed through an HTML parser.
+That new string, which is now HTML-spec compliant, is then passed through an HTML parser.
 
 Aliases are then referenced back to the syntax tree, allowing the expressions to be resolved. Everything is added to a linear program:
 ```js
