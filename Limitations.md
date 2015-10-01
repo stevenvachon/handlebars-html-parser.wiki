@@ -5,7 +5,7 @@ With regular Handlebars, you're producing a string that will probably be parsed 
   {{#if something}}
     attr="value">text</tag>
   {{else}}
-    />
+    ></tag>
   {{/if}}
 ```
 This library is different because we are producing HTML fragments (that are no longer text). The above code will result in a messy combination of unexpected text. It will need to be rewritten as:
@@ -13,7 +13,7 @@ This library is different because we are producing HTML fragments (that are no l
 {{#if something}}
   <tag attr="value">text</tag>
 {{else}}
-  <tag/>
+  <tag></tag>
 {{/if}}
 ```
 This is a more maintainable way of writing templates anyway.
