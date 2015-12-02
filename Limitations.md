@@ -3,7 +3,7 @@ With regular Handlebars, you're producing a string that will probably be parsed 
 ```handlebars
 <tag
   {{#if something}}
-    attr="value">text</tag>
+    {{#if somethingElse}}attr="value"{{/if}}>text</tag>
   {{else}}
     ></tag>
   {{/if}}
@@ -11,7 +11,7 @@ With regular Handlebars, you're producing a string that will probably be parsed 
 This library is different because we are producing HTML fragments (that are no longer text). The above code will result in a messy combination of unexpected text. It will need to be rewritten as:
 ```handlebars
 {{#if something}}
-  <tag attr="value">text</tag>
+  <tag {{#if somethingElse}}attr="value"{{/if}}>text</tag>
 {{else}}
   <tag></tag>
 {{/if}}
