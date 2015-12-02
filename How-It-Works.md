@@ -4,7 +4,7 @@ A Handlebars template such as:
 	value1
 </{{tag}}>
 ```
-…is parsed via `Handlebars.parse()` into a syntax tree, then re-stringified into the following (with `{{}}}` encapsulators added for visual clarity):
+…is parsed via `Handlebars.parse()` into a syntax tree, then re-stringified into the following (with `{{}}}` encapsulators added here for visual clarity):
 ```handlebars
 <{{alias1}} {{alias3}} attr="{{alias5}}" attr{{alias7}}="asdf" {{alias9}}>
 	value1
