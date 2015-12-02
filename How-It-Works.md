@@ -10,7 +10,7 @@ A Handlebars template such as:
 	value1
 </{{alias11}}>
 ```
-…(without the `{{``}}`) where each "alias" is a reference to a statement in the current (first) level of the syntax tree.
+…(without the `{{` `}}` encapsulators) where each "alias" is a reference to a statement in the current (first) level of the syntax tree.
 
 That new string, which is now HTML-spec compliant, is then passed through an HTML parser.
 
