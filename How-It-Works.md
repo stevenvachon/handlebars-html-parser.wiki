@@ -4,13 +4,13 @@ A Handlebars template such as:
 	value1
 </{{tag}}>
 ```
-…is parsed via `Handlebars.parse()` into a syntax tree, then re-stringified into:
+…is parsed via `Handlebars.parse()` into a syntax tree, then re-stringified into the following (with `{{}}}` encapsulators added for visual clarity):
 ```handlebars
 <{{alias1}} {{alias3}} attr="{{alias5}}" attr{{alias7}}="asdf" {{alias9}}>
 	value1
 </{{alias11}}>
 ```
-…(without the `{{` `}}` encapsulators) where each "alias" is a reference to a statement in the current (first) level of the syntax tree.
+…where each "alias" is a reference to a statement in the current (first) level of the syntax tree.
 
 That new string, which is now HTML-spec compliant, is then passed through an HTML parser.
 
