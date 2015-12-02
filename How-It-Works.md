@@ -16,7 +16,8 @@ That new string, which is now HTML-spec compliant, is then passed through an HTM
 
 Aliases are then referenced back to the syntax tree, allowing the expressions to be resolved. Everything is added to a linear program:
 ```js
-[
+// THIS IS OUTDATED
+/*[
 	startTag,
 	startTagName, variable, endTagName,
 	??variable??,
@@ -28,5 +29,5 @@ Aliases are then referenced back to the syntax tree, allowing the expressions to
 	text,
 	
 	startTag(closing=true), startTagName, variable, endTagName, endTag
-]
+]*/
 ```
